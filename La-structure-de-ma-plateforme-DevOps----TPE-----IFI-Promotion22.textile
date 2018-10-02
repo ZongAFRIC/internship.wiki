@@ -5,6 +5,7 @@ Les outils
 2. github
 3. Jenkins
 4. Docker
+5. Heroku
 
 1.Installation de git sur linux 
 	<pre><code>sudo apt-get update</code></pre>
@@ -38,8 +39,11 @@ Aller en ligne de commande dans le repertoire contenant le projet  que vous voul
 <pre><code>"Guide d'installation":https://www.digitalocean.com/community/tutorials/how-to-install-jenkins-on-ubuntu-16-04</code></pre>
 
 
-3.Installation de docker
+4.Installation de docker
 "Guide d'installation de docker ":https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-16-04
+
+5.Heroku
+
 
 
 Structure du programme :+1: 
