@@ -35,6 +35,8 @@ Aller en ligne de commande dans le repertoire contenant le projet  que vous voul
 	<pre><code>sudo apt-get update</code></pre>
 	<pre><code>sudo apt-get install jenkins</code></pre>
 
+<pre><code>"Guide d'installation":https://www.digitalocean.com/community/tutorials/how-to-install-jenkins-on-ubuntu-16-04</code></pre>
+
 
 3.Installation de docker
 ## ### # ******
