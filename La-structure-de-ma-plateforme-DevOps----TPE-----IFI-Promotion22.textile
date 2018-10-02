@@ -42,7 +42,8 @@ Aller en ligne de commande dans le repertoire contenant le projet  que vous voul
 4.Installation de docker
 "Guide d'installation de docker ":https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-16-04
 
-5.Heroku
+5.Heroku  
+<pre><code>C'est une plate de deployement</code></pre>
 
 
 
@@ -52,3 +53,4 @@ Structure du programme :+1:
  <pre><code>Editer la pipeline dans ce fichier</code></pre>
  <pre><code>Créer un dossier docker à la racine du projet </code></pre>
  <pre><code>créer le fichier Dockerfile à l'interieur</code></pre>
+***
